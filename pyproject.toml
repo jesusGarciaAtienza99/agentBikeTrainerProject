@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-bike-trainer"
+version = "0.1.0"
+description = "Strava connectivity layer for an AI bike training agent"
+requires-python = ">=3.9"
+dependencies = [
+    "httpx>=0.27,<1",
+    "keyring>=25,<26",
+]
+
+[project.scripts]
+agent-bike-trainer = "agent_bike_trainer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
